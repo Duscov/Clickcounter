@@ -1,0 +1,36 @@
+/* Общий стиль страницы */
+body {
+    font-family: Arial, sans-serif;
+    background: linear-gradient(to right, #4facfe, #00f2fe); /* красивый градиент */
+    color: white;
+    text-align: center;
+    padding: 50px;
+}
+
+/* Счётчик */
+#counter {
+    font-size: 4em;
+    margin: 20px 0;
+}
+
+/* Кнопка */
+#clickBtn {
+    font-size: 1.5em;
+    padding: 15px 30px;
+    border: none;
+    border-radius: 10px;
+    background-color: #ff6f61;
+    color: white;
+    cursor: pointer;
+    transition: transform 0.1s ease-in-out;
+}
+
+/* Эффект при наведении */
+#clickBtn:hover {
+    background-color: #ff3b2e;
+}
+
+/* Анимация прыжка */
+.jump {
+    transform: scale(1.1);
+}
